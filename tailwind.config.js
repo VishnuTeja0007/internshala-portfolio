@@ -2,7 +2,15 @@
 module.exports = {
   content: ["./src/index.html"],
   theme: {
-    extend: {},
+    extend: {
+      screens:{
+        'xs':'425px',
+        'xxs':'370px',
+        'xxxs':'320px',
+        'xxxxs':'200px',
+        'ssm':'730px',
+      }
+    },
   },
   plugins: [],
 }
