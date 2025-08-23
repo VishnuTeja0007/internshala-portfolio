@@ -9,6 +9,7 @@ module.exports = {
         'xxxs':'320px',
         'xxxxs':'200px',
         'ssm':'730px',
+        'm':'700px' 
       }
     },
   },
