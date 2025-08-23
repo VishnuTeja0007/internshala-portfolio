@@ -58,13 +58,13 @@
                 </div>
                 <div class="ssm:flex ssm:flex-row items-center justify-center xxxxs:hidden">
                     <ul class="ssm:flex ssm:flex-row items-center justify-end gap-4 text-nowrap">
-                        <li class="hover:text-teal-300  visited:text-teal-300 font-semibold"><a href="">Home</a></li>
-                        <li class="hover:text-teal-300 visited:text-teal-300 font-semibold"><a href="">About Me</a></li>
-                        <li class="hover:text-teal-300 visited:text-teal-300 font-semibold"><a href="">Skills</a></li>
+                        <li class="hover:text-teal-300  visited:text-teal-300 font-semibold"><a href="#home">Home</a></li>
+                        <li class="hover:text-teal-300 visited:text-teal-300 font-semibold"><a href="#about">About Me</a></li>
+                        <li class="hover:text-teal-300 visited:text-teal-300 font-semibold"><a href="#skills">Skills</a></li>
                         <li class="hover:text-teal-300 visited:text-teal-300 font-semibold"><a
-                                href="">Certifications</a></li>
-                        <li class="hover:text-teal-300 visited:text-teal-300 font-semibold"><a href="">Projects</a></li>
-                        <li class="hover:text-teal-300 visited:text-teal-300 font-semibold"><a href="">Contact Me</a>
+                                href="#certifications">Certifications</a></li>
+                        <li class="hover:text-teal-300 visited:text-teal-300 font-semibold"><a href="#projects">Projects</a></li>
+                        <li class="hover:text-teal-300 visited:text-teal-300 font-semibold"><a href="#contact">Contact Me</a>
                         </li>
 
                     </ul>
@@ -89,12 +89,12 @@
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
                                 </svg>
                             </label>
-                            <li class="hover:bg-gray-400	hover:text-white"><a href="#">Home</a></li>
-                            <li class="hover:bg-gray-400	hover:text-white"><a href="#">About</a></li>
-                            <li class="hover:bg-gray-400	hover:text-white"><a href="">Skills</a></li>
-                            <li class="hover:bg-gray-400	hover:text-white"><a href="">Services</a></li>
-                            <li class="hover:bg-gray-400	hover:text-white"><a href="">Portfolio</a></li>
-                            <li class="hover:bg-gray-400	hover:text-white"><a href="#">Contact</a></li>
+                            <li class="hover:bg-gray-400	hover:text-white"><a href="#home">Home</a></li>
+                            <li class="hover:bg-gray-400	hover:text-white"><a href="#about">About</a></li>
+                            <li class="hover:bg-gray-400	hover:text-white"><a href="#skills">Skills</a></li>
+                            <li class="hover:bg-gray-400	hover:text-white"><a href="#certifications">Certifications</a></li>
+                            <li class="hover:bg-gray-400	hover:text-white"><a href="#projects">Projects</a></li>
+                            <li class="hover:bg-gray-400	hover:text-white"><a href="#contact">Contact</a></li>
                         </ul>
                     </div>
                 </div>
@@ -104,14 +104,15 @@
 
     <!--main section (body)-->
     <main>
-        <section id="Home" class="m:p-12 gradient-bg"" >
-    <article class=" gradient-bg w-fullmax-w-screen-xl h-auto my-6 flex flex-col sm:flex-row sm:items-start sm:pt-8
+        <!-- Home Section -->
+        <section id="home" class="m:p-12 gradient-bg">
+            <article class=" gradient-bg w-full max-w-screen-xl h-auto my-6 flex flex-col sm:flex-row sm:items-start sm:pt-8
             items-center justify-start p-4 px-4 lg:max-w-7xl lg:mx-auto lg:rounded-2xl lg:p-16 lg:mt-16 lg:gap-16">
-
+<!-- profile-photo -->
             <figure class="xxxs:max-h-64 h-64 xxxs:w-3/4 xs:max-w-72 mx-auto my-8 sm:order-last lg:w-96 lg:h-96"
                 id="profile-photo">
             </figure>
-
+<!-- description -->
             <div
                 class="w-full h-auto flex flex-col items-center justify-center sm:items-start sm:order sm:p-6 sm:pt-8 sm:gap-4 lg:p-0 lg:pt-0 lg:gap-6">
                 <header class="text-center sm:text-left sm:text-wrap">
@@ -122,6 +123,7 @@
                 <p class="text-md text-center sm:text-left lg:text-lg">I build beautiful, performant web applications
                     using the MERN stack. Passionate about crafting clean code and seamless user experiences.</p>
                 <nav>
+                    <!-- social Icons -->
                     <div
                         class="social-icons-tray flex flex-row items-center justify-center my-2 gap-4 sm:gap-6 lg:gap-8">
                         <a href="" class="hover:scale-110 transition-transform duration-300">
@@ -213,6 +215,7 @@
                         </a>
                     </div>
                 </nav>
+                <!-- download and contat pages -->
                 <div class="details flex flex-col sm:flex-row items-center sm:justify-start justify-center lg:gap-8">
                     <a class="btn-primary my-2 mr-3  border-b-2 border-transparent hover:border-teal-400 transition duration-300 lg:text-lg lg:my-0 lg:mr-0"
                         href="./assets/resume/VishnuTejaResume.pdf" download="VishnuTejaResume">
@@ -226,7 +229,8 @@
             </div>
             </article>
         </section>
-        <section class=" px-6 py-6 bg-gradient-to-b from-white via-gray-50 to-gray-100">
+        <!-- main body starts here -->
+        <section id="about" class=" px-6 py-6 bg-gradient-to-b from-white via-gray-50 to-gray-100">
 
             <article
                 class=" max-w-screen-2xl mx-auto bg-white/80 box-shadow-effect  rounded-2xl px-6 py-6 backdrop-blur-md">
@@ -305,7 +309,7 @@
 
             </article>
         </section>
-        <section
+        <section id="skills"
             class="skills box-shadow-effect bg-gradient-to-b from-white via-stone-50 to-stone-100 flex flex-col align-center justify-center  mx-auto">
 
             <header class="mx-auto my-4">
@@ -644,7 +648,9 @@
             </article>
 
         </section>
+        <!-- certifications -->
         <section
+        id="certifications"
             class="certifications bg-gradient-to-b from-white via-stone-50 to-stone-100 flex flex-col align-center justify-center h-auto mx-auto">
 
             <header class="mx-auto my-4">
@@ -731,8 +737,9 @@
             </article>
             <!-- </div> -->
         </section>
-
+<!-- projects section starts -->
         <section
+        id="projects"
             class="projects bg-gradient-to-b from-white via-stone-50 to-stone-100 flex flex-col align-center justify-center h-auto mx-auto">
 
             <header class="mx-auto my-4">
@@ -875,8 +882,8 @@
                 </article>
             </div>
         </section>
-
-        <section class="bg-gradient-to-b from-white via-stone-50 to-stone-100 py-12 px-4">
+<!-- contact section -->
+        <section id="contact" class="bg-gradient-to-b from-white via-stone-50 to-stone-100 py-12 px-4">
             <div class="max-w-screen-lg mx-auto">
 
                 <header class="text-center mb-8">
@@ -937,7 +944,7 @@
 
     </main>
     <!-- footer section-->
-    =<footer class="w-full bg-stone-800 text-white py-8 px-6">
+    <footer class="w-full bg-stone-800 text-white py-8 px-6">
         <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
 
             <!-- Name / Brand -->

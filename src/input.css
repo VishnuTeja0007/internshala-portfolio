@@ -27,13 +27,12 @@
         width: 50vw;
         right: 0;
         top: 0;
-        /* Transparent with blur */
+
         background: rgba(255, 255, 255, 0.2);
-        /* semi-transparent white */
+
         backdrop-filter: blur(10px);
-        /* blur the background behind */
+
         -webkit-backdrop-filter: blur(10px);
-        /* for Safari */
 
     }
 
@@ -134,20 +133,6 @@
 
 
 
-/* .circle {
-    width: 100px;
-    height: 100px;
-    border-radius: 50%;
-    background: conic-gradient(#4ade80 calc(var(--percent) * 1%),
-            #e5e7eb 0);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-weight: bold;
-    font-size: 1.2rem;
-    --percent: 95;
-    /* Change this to 30, 60, -50 etc. */
-/* }  */
 
 #skill1 {
     width: 100px;
@@ -226,7 +211,7 @@
     justify-content: center;
 }
 
-/* Optional for negative percentage (red) */
+
 .circle[data-percent="-50"] {
     --percent: 50;
     background: conic-gradient(#f87171 calc(var(--percent) * 1%), #e5e7eb 0);
@@ -283,7 +268,7 @@
   position: relative;
   width: 100%;
   height: 370px;
-  aspect-ratio: 3 / 4; /* ✅ makes height responsive (3:4 ratio) */
+  aspect-ratio: 3 / 4; 
   transition: transform 0.6s;
   transform-style: preserve-3d;
 }
@@ -295,7 +280,7 @@
 .certification-front,
 .certification-back {
   position: absolute;
-  inset: 0; /* ✅ fills parent without needing width/height */
+  inset: 0;
   backface-visibility: hidden;
   border-radius: 1rem;
   padding: 1rem;
@@ -305,13 +290,13 @@
   align-items: center;
   justify-content: center;
   background: rgba(255, 255, 255, 0.85);
-  /* box-shadow: 0 4px 10px rgba(0,0,0,0.1); */
+ 
 }
 
 .certification-back {
   transform: rotateY(180deg);
   background: rgba(255, 255, 255, 0.95);
-  overflow-y: auto; /* scroll if content too long */
+  overflow-y: auto; 
 }
 
 .certification-image img {
@@ -332,7 +317,7 @@
 }
 
 
-/*project section css*/
+
 .project-container{
     height: auto;
     width: 90vw;

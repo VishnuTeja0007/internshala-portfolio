@@ -684,10 +684,6 @@ video {
   height: 100%;
 }
 
-.h-3 {
-  height: 0.75rem;
-}
-
 .max-h-64 {
   max-height: 16rem;
 }
@@ -714,6 +710,10 @@ video {
 
 .max-w-screen-lg {
   max-width: 1024px;
+}
+
+.max-w-screen-xl {
+  max-width: 1280px;
 }
 
 .max-w-sm {
@@ -776,20 +776,16 @@ video {
   gap: 1.5rem;
 }
 
-.gap-10 {
-  gap: 2.5rem;
+.space-x-2 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 0;
+  margin-right: calc(0.5rem * var(--tw-space-x-reverse));
+  margin-left: calc(0.5rem * calc(1 - var(--tw-space-x-reverse)));
 }
 
 .space-y-6 > :not([hidden]) ~ :not([hidden]) {
   --tw-space-y-reverse: 0;
   margin-top: calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));
   margin-bottom: calc(1.5rem * var(--tw-space-y-reverse));
-}
-
-.space-x-2 > :not([hidden]) ~ :not([hidden]) {
-  --tw-space-x-reverse: 0;
-  margin-right: calc(0.5rem * var(--tw-space-x-reverse));
-  margin-left: calc(0.5rem * calc(1 - var(--tw-space-x-reverse)));
 }
 
 .self-start {
@@ -905,10 +901,6 @@ video {
 .object-cover {
   -o-object-fit: cover;
      object-fit: cover;
-}
-
-.p-16 {
-  padding: 4rem;
 }
 
 .p-3 {
@@ -1127,13 +1119,9 @@ video {
     width: 50vw;
     right: 0;
     top: 0;
-    /* Transparent with blur */
     background: rgba(255, 255, 255, 0.2);
-    /* semi-transparent white */
     backdrop-filter: blur(10px);
-    /* blur the background behind */
     -webkit-backdrop-filter: blur(10px);
-    /* for Safari */
   }
 
   .sidebar ul {
@@ -1224,22 +1212,6 @@ video {
   /* Ensures the bar stays inside the container */
 }
 
-/* .circle {
-    width: 100px;
-    height: 100px;
-    border-radius: 50%;
-    background: conic-gradient(#4ade80 calc(var(--percent) * 1%),
-            #e5e7eb 0);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-weight: bold;
-    font-size: 1.2rem;
-    --percent: 95;
-    /* Change this to 30, 60, -50 etc. */
-
-/* }  */
-
 #skill1 {
   width: 100px;
   height: 100px;
@@ -1316,8 +1288,6 @@ video {
   justify-content: center;
 }
 
-/* Optional for negative percentage (red) */
-
 .circle[data-percent="-50"] {
   --percent: 50;
   background: conic-gradient(#f87171 calc(var(--percent) * 1%), #e5e7eb 0);
@@ -1375,7 +1345,6 @@ video {
   width: 100%;
   height: 370px;
   aspect-ratio: 3 / 4;
-  /* ✅ makes height responsive (3:4 ratio) */
   transition: transform 0.6s;
   transform-style: preserve-3d;
 }
@@ -1388,7 +1357,6 @@ video {
 .certification-back {
   position: absolute;
   inset: 0;
-  /* ✅ fills parent without needing width/height */
   backface-visibility: hidden;
   border-radius: 1rem;
   padding: 1rem;
@@ -1398,14 +1366,12 @@ video {
   align-items: center;
   justify-content: center;
   background: rgba(255, 255, 255, 0.85);
-  /* box-shadow: 0 4px 10px rgba(0,0,0,0.1); */
 }
 
 .certification-back {
   transform: rotateY(180deg);
   background: rgba(255, 255, 255, 0.95);
   overflow-y: auto;
-  /* scroll if content too long */
 }
 
 .certification-image img {
@@ -1426,8 +1392,6 @@ video {
 .certification-back{
   justify-content: center;
 }
-
-/*project section css*/
 
 .project-container{
   height: auto;
@@ -1473,28 +1437,12 @@ video {
   opacity: 1;
 }
 
-.visited\:text-teal-900:visited {
-  color: rgb(19 78 74 );
-}
-
-.visited\:text-teal-500:visited {
-  color: rgb(20 184 166 );
-}
-
 .visited\:text-teal-300:visited {
   color: rgb(94 234 212 );
 }
 
-.hover\:block:hover {
-  display: block;
-}
-
-.hover\:h-3:hover {
-  height: 0.75rem;
-}
-
-.hover\:w-5:hover {
-  width: 1.25rem;
+.visited\:text-teal-900:visited {
+  color: rgb(19 78 74 );
 }
 
 .hover\:scale-110:hover {
@@ -1523,8 +1471,9 @@ video {
   background-color: rgb(15 118 110 / var(--tw-bg-opacity, 1));
 }
 
-.hover\:p-4:hover {
-  padding: 1rem;
+.hover\:text-teal-300:hover {
+  --tw-text-opacity: 1;
+  color: rgb(94 234 212 / var(--tw-text-opacity, 1));
 }
 
 .hover\:text-teal-400:hover {
@@ -1535,11 +1484,6 @@ video {
 .hover\:text-white:hover {
   --tw-text-opacity: 1;
   color: rgb(255 255 255 / var(--tw-text-opacity, 1));
-}
-
-.hover\:text-teal-300:hover {
-  --tw-text-opacity: 1;
-  color: rgb(94 234 212 / var(--tw-text-opacity, 1));
 }
 
 .hover\:underline:hover {
@@ -1605,12 +1549,6 @@ video {
 
   .xxxxs\:p-4 {
     padding: 1rem;
-  }
-
-  @media (min-width: 425px) {
-    .xxxxs\:xs\:flex {
-      display: flex;
-    }
   }
 }
 
@@ -1741,20 +1679,16 @@ video {
     justify-content: space-evenly;
   }
 
+  .m\:p-12 {
+    padding: 3rem;
+  }
+
   .m\:p-5 {
     padding: 1.25rem;
   }
 
   .m\:p-8 {
     padding: 2rem;
-  }
-
-  .m\:p-16 {
-    padding: 4rem;
-  }
-
-  .m\:p-12 {
-    padding: 3rem;
   }
 }
 
@@ -1779,14 +1713,6 @@ video {
 
   .md\:justify-start {
     justify-content: flex-start;
-  }
-
-  .md\:p-16 {
-    padding: 4rem;
-  }
-
-  .md\:p-12 {
-    padding: 3rem;
   }
 
   .md\:text-left {
