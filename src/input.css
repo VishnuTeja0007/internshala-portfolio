@@ -6,14 +6,18 @@
     box-sizing: border-box;
 }
 
-body {
+.gradient-bg{
     margin: 0;
-    min-height: 100vh;
+    height: auto;
     background: radial-gradient(circle at 30% 70%, #a7f3d0 10%, transparent 50%),
         radial-gradient(circle at 70% 40%, #c4b5fd 10%, transparent 50%),
         #ffffff;
 }
 
+.box-shadow-effect{
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+
+}
 @media screen and (max-width: 640px) {
 
     .sidebar {
@@ -23,13 +27,12 @@ body {
         width: 50vw;
         right: 0;
         top: 0;
-        /* Transparent with blur */
+
         background: rgba(255, 255, 255, 0.2);
-        /* semi-transparent white */
+
         backdrop-filter: blur(10px);
-        /* blur the background behind */
+
         -webkit-backdrop-filter: blur(10px);
-        /* for Safari */
 
     }
 
@@ -104,7 +107,7 @@ body {
     justify-content: space-around;
     width: 100%;
     background-color: transparent;
-    padding: 5px;
+    padding: 10px;
     gap: 10px;
     text-align: center;
 }
@@ -128,33 +131,64 @@ body {
     /* Ensures the bar stays inside the container */
 }
 
-.skill-progress-bar {
-    width: 90%;
-    background-color: #4CAF50;
-    /* A nice green color */
-    border-radius: 10px;
-    position: absolute;
-    bottom: 0;
-    /* Aligns the bar to the bottom of its container */
-    transition: height 0.8s ease-in-out;
-    /* Smooth animation for the fill */
-    height: 10px;
-    /* Start with a height of 0 to enable the animation */
-}
 
-.circle {
+
+
+#skill1 {
     width: 100px;
     height: 100px;
     border-radius: 50%;
-    background: conic-gradient(#4ade80 calc(var(--percent) * 1%),
+    background: conic-gradient(#4ade80 calc(var(--percent1) * 1%),
             #e5e7eb 0);
     display: flex;
     align-items: center;
     justify-content: center;
     font-weight: bold;
     font-size: 1.2rem;
-    --percent: 95;
-    /* Change this to 30, 60, -50 etc. */
+    --percent1: 90;
+
+
+}
+#skill2{
+    width: 100px;
+    height: 100px;
+    border-radius:50%;
+     background: conic-gradient(#4ade80 calc(var(--percent2) * 1%),
+            #e5e7eb 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+    --percent2:90;
+    
+}
+#skill0{
+    width: 100px;
+    height: 100px;
+    border-radius:50%;
+     background: conic-gradient(#4ade80 calc(var(--percent0) * 1%),
+            #e5e7eb 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+    --percent0:95;
+}
+
+#skill3{
+    width: 100px;
+    height: 100px;
+    border-radius:50%;
+     background: conic-gradient(#4ade80 calc(var(--percent3) * 1%),
+            #e5e7eb 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+    --percent3:80;
 }
 
 .interpersonal-skills-list {
@@ -177,7 +211,7 @@ body {
     justify-content: center;
 }
 
-/* Optional for negative percentage (red) */
+
 .circle[data-percent="-50"] {
     --percent: 50;
     background: conic-gradient(#f87171 calc(var(--percent) * 1%), #e5e7eb 0);
@@ -194,67 +228,100 @@ body {
 
 }
 
-.certifications-container {
-    margin: 10px auto;
-    width: 90vw;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding: 10px;
-    perspective: 1000px; /* needed for 3D flip */
+#html-progress-bar{
+    width: 95%;
+    background-color: #4CAF50; 
+    border-radius: 10px;
+    position: absolute;
+    bottom: 0;
+    transition: height 0.8s ease-in-out;
+    height: 10px;
+}
+#css-progress-bar{
+    width: 90%;
+    background-color: #4CAF50; 
+    border-radius: 10px;
+    position: absolute;
+    bottom: 0;
+    transition: height 0.8s ease-in-out;
+    height: 10px;
+}
+
+#tailwind-css-bar{
+    width: 90%;
+    background-color: #4CAF50; 
+    border-radius: 10px;
+    position: absolute;
+    bottom: 0;
+    transition: height 0.8s ease-in-out;
+    height: 10px;
+}
+
+ .certifications-container {
+  margin: 10px auto;
+  width: 100%;
+  max-width: 400px; 
+  perspective: 1000px;
 }
 
 .certification-inner {
-    position: relative;
-    width: 90vw; /* fixed width */
-    height: 300px; /* fixed height */
-    transition: transform 0.5s;
-    transform-style: preserve-3d;
+  position: relative;
+  width: 100%;
+  height: 370px;
+  aspect-ratio: 3 / 4; 
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
 }
 
 .certifications-container:hover .certification-inner {
-    transform: rotateY(180deg);
+  transform: rotateY(180deg);
 }
 
 .certification-front,
 .certification-back {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    backface-visibility: hidden;
-    border-radius: 1rem;
-    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06);
-    padding: 1rem;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    background: rgba(255, 255, 255, 0.8);
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  border-radius: 1rem;
+  padding: 1rem;
+  display: flex;
+  height: 370px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.85);
+ 
 }
 
 .certification-back {
-    transform: rotateY(180deg);
-    background: rgba(255, 255, 255, 0.9);
+  transform: rotateY(180deg);
+  background: rgba(255, 255, 255, 0.95);
+  overflow-y: auto; 
 }
 
 .certification-image img {
-    width: 80%;
-    height: auto;
-    border-radius: 0.5rem;
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+  object-fit: cover;
 }
 
 .certification-back p {
-    font-size: 0.875rem;
-    line-height: 1.25rem;
-    color: #4a5568;
-    text-align: center;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: #4a5568;
+  text-align: center;
+}
+.certification-back{
+    justify-content: center;
 }
 
 
-/*project section css*/
+
 .project-container{
     height: auto;
     width: 90vw;
+    max-width: 400px;
     margin: 10px auto;
     background-color: bisque;
   
